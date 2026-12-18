@@ -1,4 +1,4 @@
-#import "@preview/unequivocal-ams:0.1.1": ams-article, theorem, proof
+#import "@preview/unequivocal-ams:0.1.2": ams-article, theorem, proof
 
 #show: ams-article.with(
   title: [HM WS 24/25 – Übungsblatt 2],
